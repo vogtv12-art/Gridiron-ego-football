@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+  <title>Gridiron Ego Football</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.165.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <section class="scoreboard">
+      <span id="teamAway">ATL 0</span>
+      <b id="clock">5:00</b>
+      <span id="teamHome">0 DAL</span>
+    </section>
+    <section class="downbox"><b id="down">1st &amp; 10</b><span id="ballpos">BALL @ 25</span></section>
+    <section id="stamina"><i></i></section>
+  </section>
+
+  <div id="playbook" class="panel open">
+    <header><div><small>OFFENSE</small><h2>Playbook</h2></div><button id="closePlaybook">×</button></header>
+    <div id="plays"></div>
+  </div>
+
+  <div id="receiverHud"></div>
+  <div id="callout"></div>
+
+  <div id="touchLeft" class="touch-zone"><div id="joystick"><i></i></div></div>
+  <div id="touchRight" class="touch-zone"></div>
+  <div id="touchActions">
+    <button data-action="sprint" class="round action">SPRINT</button>
+    <button data-action="hike" class="wide action">HIKE</button>
+  </div>
+
+  <button id="menuButton">PLAYBOOK</button>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
